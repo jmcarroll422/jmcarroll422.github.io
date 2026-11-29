@@ -16,13 +16,13 @@ The name, nav and footer are repeated at the top/bottom of each page — update 
     python3 -m http.server 8000     # then open http://localhost:8000
 
 ## Publish on GitHub Pages
-Live at https://jmcarroll422.github.io (repo: github.com/jmcarroll422/jmcarroll422.github.io). After editing pages, run `git add -A && git commit -m "Update" && git push`.
+Live at https://www.jeffreymatthewcarroll.com (also jmcarroll422.github.io; repo: github.com/jmcarroll422/jmcarroll422.github.io). After editing pages, run `git add -A && git commit -m "Update" && git push`.
 
 Setup steps used:
 1. Create a repo named `<your-username>.github.io`.
 2. Push these files to the `main` branch.
 3. Repo → Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. Optional custom domain: add it under Settings → Pages and create a `CNAME` DNS record pointing to `<your-username>.github.io`.
+4. Custom domain: set in Settings → Pages (CNAME file). DNS is managed in Weebly/Square: four A records for @ (185.199.108-111.153) and a CNAME www → jmcarroll422.github.io. Keep the Google TXT and MX records.
 
 ## Automatic CV updates
 Whenever `~/Desktop/CV/CV - Carroll, Jeffrey.pdf` changes, the site's `assets/cv.pdf` is replaced and pushed to GitHub (live about a minute later).
