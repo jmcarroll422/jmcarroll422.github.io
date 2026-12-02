@@ -150,3 +150,8 @@ footer {
   nav, footer { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* ---------- Personal page photos ---------- */
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 0 0 1.5rem; }
+.photo-pair img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; display: block; }
+.photo-wide { width: 100%; height: auto; border-radius: 3px; display: block; margin: 0 0 1.5rem; }
