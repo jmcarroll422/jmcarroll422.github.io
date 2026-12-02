@@ -153,5 +153,7 @@ footer {
 
 /* ---------- Personal page photos ---------- */
 .photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 0 0 1.5rem; }
+.photo-pair figure { margin: 0; }
+.photo-pair figcaption { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 0.3rem; font-style: italic; }
 .photo-pair img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; display: block; }
 .photo-wide { width: 100%; height: auto; border-radius: 3px; display: block; margin: 0 0 1.5rem; }
